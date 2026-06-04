@@ -1,0 +1,902 @@
+{
+"document_title": "ZEPTO QUICK COMMERCE AI CHATBOT DATASET",
+"document_type": "Quick Commerce AI Chatbot Knowledge Base",
+"source": "Uploaded DOCX Document",
+"language": "English",
+"created_at": "",
+"sections": [
+{
+"section_id": "SEC_001",
+"section_title": "Return Policy",
+"section_summary": "Defines product return eligibility, conditions, refund processing, and non-returnable categories for quick commerce operations.",
+"keywords": [
+"returns",
+"refund verification",
+"damaged products",
+"expired items",
+"non-returnable items",
+"return window"
+],
+"content": [
+{
+"content_id": "RET_001",
+"content_type": "policy",
+"heading": "Return Eligibility and Conditions",
+"paragraph": "Zepto allows customers to return eligible products when items are damaged, expired, incorrect, missing, or of poor quality. Customers are required to raise return requests within the allowed return window, and product verification may be required before approval. Once verification is completed successfully, refunds are initiated through the approved refund process. The policy is designed to maintain product quality standards while ensuring customer satisfaction in grocery and essentials delivery services.",
+"semantic_tags": [
+"return_policy",
+"product_verification",
+"customer_support",
+"refund_process"
+],
+"important_entities": [
+"Zepto",
+"return request",
+"refund",
+"verification"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Return Policy",
+"subtopic": "Eligibility"
+}
+},
+{
+"content_id": "RET_002",
+"content_type": "policy",
+"heading": "Non-Returnable Products",
+"paragraph": "Certain product categories are marked as non-returnable due to hygiene, freshness, and safety standards. These include fresh produce after usage, opened consumables, hygiene products, personal care items, baby care products, and medicines. The restrictions are implemented to ensure consumer safety and compliance with product handling standards in quick commerce operations.",
+"semantic_tags": [
+"non_returnable_products",
+"hygiene_policy",
+"safety_standards"
+],
+"important_entities": [
+"fresh produce",
+"personal care items",
+"medicines",
+"baby care items"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Return Policy",
+"subtopic": "Non-Returnable Products"
+}
+}
+]
+},
+{
+"section_id": "SEC_002",
+"section_title": "Shipping and Delivery Policy",
+"section_summary": "Explains delivery operations, tracking, delivery status flow, and failure conditions.",
+"keywords": [
+"shipping",
+"delivery",
+"ETA",
+"tracking",
+"delivery partner",
+"order status"
+],
+"content": [
+{
+"content_id": "SHIP_001",
+"content_type": "policy",
+"heading": "Delivery Operations",
+"paragraph": "Zepto provides fast delivery services for groceries and essentials through dark stores and local delivery partners. Delivery is available only in supported locations, and estimated delivery times depend on product availability and customer distance from fulfillment centers. Customers can track their orders live within the application, while delivery charges may vary depending on order value and surge timings.",
+"semantic_tags": [
+"delivery_service",
+"live_tracking",
+"dark_store",
+"quick_commerce"
+],
+"important_entities": [
+"Zepto",
+"delivery partners",
+"dark stores",
+"live tracking"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Shipping Policy",
+"subtopic": "Delivery Operations"
+}
+},
+{
+"content_id": "SHIP_002",
+"content_type": "workflow",
+"heading": "Delivery Failure Conditions and Statuses",
+"paragraph": "Delivery failures can occur when customers are unavailable, addresses are incorrect, phones are unreachable, weather conditions disrupt operations, or store inventory becomes unavailable. The order lifecycle is represented through delivery status stages including order placed, packed, out for delivery, delivered, and failed delivery. These statuses help customers and support teams monitor order progress in real time.",
+"semantic_tags": [
+"delivery_failure",
+"order_tracking",
+"delivery_status"
+],
+"important_entities": [
+"failed delivery",
+"out for delivery",
+"order placed",
+"delivered"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Shipping Policy",
+"subtopic": "Delivery Status"
+}
+}
+]
+},
+{
+"section_id": "SEC_003",
+"section_title": "Payment Policy",
+"section_summary": "Describes payment methods, transaction verification, and payment failure scenarios.",
+"keywords": [
+"payments",
+"UPI",
+"COD",
+"payment verification",
+"transaction failure"
+],
+"content": [
+{
+"content_id": "PAY_001",
+"content_type": "policy",
+"heading": "Supported Payment Methods",
+"paragraph": "Zepto supports multiple payment methods to ensure a seamless checkout experience for customers. Available options include UPI, debit cards, credit cards, digital wallets, net banking, and cash on delivery. Payment verification is required for successful order confirmation, and failed transactions may automatically reverse based on banking and payment gateway rules. Cash on delivery services are available only in selected locations.",
+"semantic_tags": [
+"payment_methods",
+"checkout",
+"digital_payments",
+"COD"
+],
+"important_entities": [
+"UPI",
+"Debit Card",
+"Credit Card",
+"Cash on Delivery"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Payment Policy",
+"subtopic": "Payment Methods"
+}
+},
+{
+"content_id": "PAY_002",
+"content_type": "error_handling",
+"heading": "Payment Failure Reasons",
+"paragraph": "Payment failures may occur because of insufficient account balance, network timeouts, bank server issues, incorrect OTP submission, or declined transactions from banking systems. These failure conditions are important for chatbot troubleshooting and customer support automation, enabling quick identification of transaction-related issues.",
+"semantic_tags": [
+"payment_failure",
+"transaction_errors",
+"OTP_verification"
+],
+"important_entities": [
+"OTP",
+"bank server",
+"transaction declined",
+"network timeout"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Payment Policy",
+"subtopic": "Failure Handling"
+}
+}
+]
+},
+{
+"section_id": "SEC_004",
+"section_title": "Cancellation Policy",
+"section_summary": "Defines order cancellation conditions, reasons, and refund initiation processes.",
+"keywords": [
+"order cancellation",
+"refund",
+"dispatch",
+"auto cancellation"
+],
+"content": [
+{
+"content_id": "CAN_001",
+"content_type": "policy",
+"heading": "Order Cancellation Rules",
+"paragraph": "Customers can cancel orders before the packing process begins, depending on the current order stage. Orders that have already been dispatched may no longer be eligible for cancellation. In some cases, automatic cancellations may occur because of product unavailability, payment failures, or delivery issues. Refunds for prepaid orders are initiated automatically once the cancellation process is confirmed.",
+"semantic_tags": [
+"cancellation_policy",
+"refund_automation",
+"order_processing"
+],
+"important_entities": [
+"prepaid orders",
+"dispatch",
+"auto cancellation",
+"refund initiation"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Cancellation Policy",
+"subtopic": "Cancellation Rules"
+}
+}
+]
+},
+{
+"section_id": "SEC_005",
+"section_title": "Refund Policy",
+"section_summary": "Describes refund processing timelines, modes, and refund status tracking.",
+"keywords": [
+"refund",
+"wallet refund",
+"bank refund",
+"refund status"
+],
+"content": [
+{
+"content_id": "REF_001",
+"content_type": "policy",
+"heading": "Refund Processing and Modes",
+"paragraph": "Refunds are processed after successful order cancellations or approved return verifications. Refund timelines vary depending on the original payment method used during checkout. Wallet refunds are generally processed faster than bank refunds, and partial refunds may be issued for partially cancelled orders. Refunds can be credited to the original payment source, digital wallet, or store credits depending on system configuration and customer preference.",
+"semantic_tags": [
+"refund_processing",
+"wallet_refund",
+"partial_refund"
+],
+"important_entities": [
+"wallet refund",
+"store credits",
+"refund initiated",
+"refund completed"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Refund Policy",
+"subtopic": "Refund Workflow"
+}
+}
+]
+},
+{
+"section_id": "SEC_006",
+"section_title": "Product Information",
+"section_summary": "Contains structured product metadata, pricing details, categories, and availability information.",
+"keywords": [
+"product catalog",
+"SKU",
+"pricing",
+"inventory",
+"categories"
+],
+"content": [
+{
+"content_id": "PROD_001",
+"content_type": "dataset",
+"heading": "Product Metadata",
+"paragraph": "The product information dataset contains detailed metadata required for AI-powered product search, recommendations, and inventory management. Product attributes include product name, brand name, category, subcategory, product description, ingredients, nutritional information, weight or volume, shelf life, manufacturer details, images, SKU code, barcode, country of origin, and usage instructions. This structured information supports semantic product retrieval and recommendation systems in chatbot applications.",
+"semantic_tags": [
+"product_dataset",
+"semantic_search",
+"recommendation_engine",
+"product_metadata"
+],
+"important_entities": [
+"SKU",
+"barcode",
+"manufacturer",
+"product category"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Product Information",
+"subtopic": "Product Metadata"
+}
+},
+{
+"content_id": "PROD_002",
+"content_type": "dataset",
+"heading": "Product Categories and Pricing",
+"paragraph": "The system organizes products into categories such as Fruits and Vegetables, Dairy and Breakfast, Snacks and Drinks, Instant Food, Frozen Food, Personal Care, Cleaning Essentials, Baby Care, Pet Care, Electronics, Fashion, and Stationery. Product availability states include in stock, out of stock, and limited stock. Pricing information includes selling price, maximum retail price, discount percentages, and combo offers, enabling personalized recommendations and promotional targeting.",
+"semantic_tags": [
+"product_categories",
+"pricing_information",
+"availability_status"
+],
+"important_entities": [
+"Fruits & Vegetables",
+"Electronics",
+"Fashion",
+"selling price"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Product Information",
+"subtopic": "Categories and Pricing"
+}
+}
+]
+},
+{
+"section_id": "SEC_007",
+"section_title": "Order Management",
+"section_summary": "Stores order lifecycle information and operational order tracking data.",
+"keywords": [
+"order lifecycle",
+"order tracking",
+"invoice",
+"delivery address"
+],
+"content": [
+{
+"content_id": "ORD_001",
+"content_type": "dataset",
+"heading": "Order Lifecycle Data",
+"paragraph": "The order management system stores complete customer order lifecycle information including order ID, ordered products, quantities, total amount, order date, delivery address, payment method, and invoice details. Order status stages include order placed, confirmed, packed, out for delivery, delivered, cancelled, and refunded. This data is critical for order tracking, customer support automation, and delivery management workflows.",
+"semantic_tags": [
+"order_management",
+"order_tracking",
+"delivery_workflow"
+],
+"important_entities": [
+"Order ID",
+"invoice details",
+"delivery address",
+"order status"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Order Management",
+"subtopic": "Order Lifecycle"
+}
+}
+]
+},
+{
+"section_id": "SEC_008",
+"section_title": "Account and Profile Data",
+"section_summary": "Contains customer profile information and authentication operations.",
+"keywords": [
+"user account",
+"authentication",
+"OTP",
+"profile management"
+],
+"content": [
+{
+"content_id": "ACC_001",
+"content_type": "dataset",
+"heading": "Customer Profile Information",
+"paragraph": "The account and profile dataset stores customer information required for authentication, personalization, and order management. User information includes customer name, mobile number, email address, saved delivery addresses, preferred payment methods, order history, and saved products. Account-related operations supported by the system include signup, login, OTP verification, password reset, address updates, and account deletion.",
+"semantic_tags": [
+"customer_profile",
+"authentication",
+"account_operations"
+],
+"important_entities": [
+"OTP verification",
+"password reset",
+"saved addresses",
+"order history"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Account Data",
+"subtopic": "User Profile"
+}
+}
+]
+},
+{
+"section_id": "SEC_009",
+"section_title": "Offers and Coupons",
+"section_summary": "Defines coupon structures, promotional offers, and discount mechanisms.",
+"keywords": [
+"coupon",
+"discount",
+"cashback",
+"membership offers"
+],
+"content": [
+{
+"content_id": "OFF_001",
+"content_type": "dataset",
+"heading": "Coupon and Offer Information",
+"paragraph": "The offers and coupons dataset contains promotional discount information used for marketing campaigns and customer retention strategies. Coupon details include coupon code, discount amount, minimum order value, expiry date, and usage limits. Offer categories include cashback offers, festival discounts, first-order offers, membership discounts, and combo offers. This data supports chatbot-driven offer recommendations and promotional notifications.",
+"semantic_tags": [
+"offers",
+"coupon_system",
+"promotions",
+"cashback"
+],
+"important_entities": [
+"coupon code",
+"festival discounts",
+"cashback offers",
+"combo offers"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Offers",
+"subtopic": "Coupons and Discounts"
+}
+}
+]
+},
+{
+"section_id": "SEC_010",
+"section_title": "Membership and Loyalty Program",
+"section_summary": "Contains premium membership benefits and rewards information.",
+"keywords": [
+"membership",
+"loyalty",
+"rewards",
+"cashback"
+],
+"content": [
+{
+"content_id": "LOY_001",
+"content_type": "dataset",
+"heading": "Membership Benefits and Rewards",
+"paragraph": "The membership and loyalty dataset contains information related to premium subscriptions and reward programs. Membership benefits include free delivery, exclusive discounts, faster customer support, and priority access to promotional offers. Reward-related information includes reward points, cashback credits, and referral rewards, enabling gamified customer engagement and retention.",
+"semantic_tags": [
+"loyalty_program",
+"membership_benefits",
+"reward_points"
+],
+"important_entities": [
+"reward points",
+"cashback credits",
+"free delivery",
+"priority offers"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Membership",
+"subtopic": "Rewards"
+}
+}
+]
+},
+{
+"section_id": "SEC_011",
+"section_title": "Customer Support Policy",
+"section_summary": "Defines support channels, complaint categories, and support ticket statuses.",
+"keywords": [
+"customer support",
+"complaints",
+"ticketing",
+"live chat"
+],
+"content": [
+{
+"content_id": "SUP_001",
+"content_type": "support",
+"heading": "Customer Support Operations",
+"paragraph": "The customer support policy defines the communication channels and complaint handling workflows used in the quick commerce platform. Customers can access support through in-app support systems, live chat, email support, and phone support. Complaint categories include missing products, wrong products, delivery delays, payment issues, refund issues, and rider complaints. Support tickets move through statuses such as ticket created, under review, resolved, and escalated.",
+"semantic_tags": [
+"customer_support",
+"ticket_management",
+"complaint_handling"
+],
+"important_entities": [
+"live chat",
+"ticket created",
+"refund issue",
+"rider complaint"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Customer Support",
+"subtopic": "Complaint Handling"
+}
+}
+]
+},
+{
+"section_id": "SEC_012",
+"section_title": "Privacy Policy",
+"section_summary": "Explains customer data collection, storage, and privacy conditions.",
+"keywords": [
+"privacy",
+"data protection",
+"customer data",
+"account deletion"
+],
+"content": [
+{
+"content_id": "PRIV_001",
+"content_type": "policy",
+"heading": "Data Collection and Privacy Conditions",
+"paragraph": "The privacy policy defines how customer data is collected, processed, and stored within the platform. Collected information includes customer names, mobile numbers, addresses, payment details, device information, and location data. The collected data is primarily used for order processing and operational improvements. The policy states that customer data is not sold to third parties, and customers have the right to request account deletion when needed.",
+"semantic_tags": [
+"privacy_policy",
+"data_collection",
+"account_deletion"
+],
+"important_entities": [
+"payment details",
+"location data",
+"account deletion",
+"device information"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Privacy Policy",
+"subtopic": "Data Usage"
+}
+}
+]
+},
+{
+"section_id": "SEC_013",
+"section_title": "FAQ Knowledge Base",
+"section_summary": "Contains frequently asked customer questions and predefined responses.",
+"keywords": [
+"FAQ",
+"refund status",
+"order tracking",
+"delivery delays"
+],
+"content": [
+{
+"content_id": "FAQ_001",
+"content_type": "faq",
+"heading": "Frequently Asked Question Topics",
+"paragraph": "The FAQ knowledge base contains predefined answers for common customer issues and chatbot interactions. Supported topics include order tracking, refund status checks, order cancellations, payment issues, delivery delays, account problems, and coupon-related issues. This structured FAQ data improves chatbot response speed and consistency for repetitive customer queries.",
+"semantic_tags": [
+"FAQ",
+"chatbot_knowledge_base",
+"customer_queries"
+],
+"important_entities": [
+"refund status",
+"coupon issues",
+"order tracking",
+"delivery delays"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "FAQ",
+"subtopic": "Knowledge Base"
+}
+}
+]
+},
+{
+"section_id": "SEC_014",
+"section_title": "Delivery Partner Information",
+"section_summary": "Stores delivery executive operational data for logistics management.",
+"keywords": [
+"delivery executive",
+"rider",
+"delivery timing",
+"assigned orders"
+],
+"content": [
+{
+"content_id": "DEL_001",
+"content_type": "dataset",
+"heading": "Delivery Executive Information",
+"paragraph": "The delivery partner information dataset stores operational details related to delivery executives and logistics management. The stored data includes rider name, contact number, delivery location, delivery timing, and assigned orders. This information supports delivery coordination, real-time logistics tracking, and customer communication during order fulfillment.",
+"semantic_tags": [
+"delivery_partner",
+"logistics",
+"rider_management"
+],
+"important_entities": [
+"rider name",
+"delivery timing",
+"assigned orders",
+"delivery location"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Delivery Partner",
+"subtopic": "Operational Data"
+}
+}
+]
+},
+{
+"section_id": "SEC_015",
+"section_title": "Inventory Management",
+"section_summary": "Maintains stock availability and warehouse inventory information.",
+"keywords": [
+"inventory",
+"warehouse",
+"stock alerts",
+"replacement products"
+],
+"content": [
+{
+"content_id": "INV_001",
+"content_type": "dataset",
+"heading": "Inventory Tracking Information",
+"paragraph": "The inventory management system maintains real-time stock visibility across warehouses and nearby stores. Inventory data includes available quantity, low stock alerts, warehouse stock levels, replacement products, and nearby store inventory. This information supports accurate product availability tracking and helps recommendation systems suggest alternatives when products are unavailable.",
+"semantic_tags": [
+"inventory_management",
+"stock_tracking",
+"warehouse_inventory"
+],
+"important_entities": [
+"low stock alerts",
+"warehouse stock",
+"replacement products",
+"nearby store inventory"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Inventory",
+"subtopic": "Stock Management"
+}
+}
+]
+},
+{
+"section_id": "SEC_016",
+"section_title": "Search and Recommendation Data",
+"section_summary": "Supports AI-driven search optimization and recommendation systems.",
+"keywords": [
+"search",
+"recommendation engine",
+"trending products",
+"semantic search"
+],
+"content": [
+{
+"content_id": "SEARCH_001",
+"content_type": "dataset",
+"heading": "Search and Recommendation Intelligence",
+"paragraph": "The search and recommendation dataset supports AI-based product discovery and personalized shopping experiences. The dataset includes product keywords, trending searches, similar products, and frequently bought together combinations. These semantic relationships help recommendation engines improve contextual retrieval and enhance customer engagement within chatbot systems.",
+"semantic_tags": [
+"recommendation_engine",
+"semantic_search",
+"AI_search"
+],
+"important_entities": [
+"trending searches",
+"similar products",
+"frequently bought together",
+"product keywords"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Search",
+"subtopic": "Recommendations"
+}
+}
+]
+},
+{
+"section_id": "SEC_017",
+"section_title": "Multilingual Support Data",
+"section_summary": "Contains multilingual chatbot response support information.",
+"keywords": [
+"multilingual",
+"localization",
+"chatbot language support"
+],
+"content": [
+{
+"content_id": "LANG_001",
+"content_type": "dataset",
+"heading": "Supported Languages",
+"paragraph": "The multilingual support dataset contains chatbot responses and operational support data in multiple regional languages. Supported languages include English, Hindi, Telugu, Tamil, and Kannada. This multilingual capability improves accessibility and enables localized customer engagement across different user groups.",
+"semantic_tags": [
+"multilingual_support",
+"localization",
+"language_support"
+],
+"important_entities": [
+"English",
+"Hindi",
+"Telugu",
+"Tamil",
+"Kannada"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Multilingual Support",
+"subtopic": "Languages"
+}
+}
+]
+},
+{
+"section_id": "SEC_018",
+"section_title": "Intent Dataset",
+"section_summary": "Defines NLP intents for chatbot understanding and routing.",
+"keywords": [
+"intent classification",
+"NLP",
+"chatbot intent"
+],
+"content": [
+{
+"content_id": "INT_001",
+"content_type": "dataset",
+"heading": "Customer Query Intents",
+"paragraph": "The intent dataset contains predefined customer query intents used for natural language understanding in chatbot systems. Example intents include track_order, cancel_order, refund_status, payment_issue, search_product, coupon_issue, and delivery_delay. These intents help AI systems classify customer requests and route conversations to the appropriate workflows.",
+"semantic_tags": [
+"intent_detection",
+"NLP",
+"chatbot_training"
+],
+"important_entities": [
+"track_order",
+"refund_status",
+"search_product",
+"delivery_delay"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Intent Dataset",
+"subtopic": "NLP Intents"
+}
+}
+]
+},
+{
+"section_id": "SEC_019",
+"section_title": "Entity Dataset",
+"section_summary": "Defines extractable entities for NLP and conversational AI pipelines.",
+"keywords": [
+"NER",
+"entities",
+"order ID",
+"product extraction"
+],
+"content": [
+{
+"content_id": "ENT_001",
+"content_type": "dataset",
+"heading": "Extractable Customer Entities",
+"paragraph": "The entity dataset contains structured entities that can be extracted from customer messages using natural language processing techniques. Supported entities include Order ID, product name, coupon code, payment method, phone number, and city name. These entities improve conversational context understanding and support context-aware chatbot responses.",
+"semantic_tags": [
+"entity_extraction",
+"NER",
+"context_awareness"
+],
+"important_entities": [
+"Order ID",
+"coupon code",
+"phone number",
+"city name"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Entity Dataset",
+"subtopic": "Named Entities"
+}
+}
+]
+},
+{
+"section_id": "SEC_020",
+"section_title": "Conversation Dataset",
+"section_summary": "Contains training conversations for chatbot interaction modeling.",
+"keywords": [
+"conversation training",
+"dialogue dataset",
+"chatbot examples"
+],
+"content": [
+{
+"content_id": "CONV_001",
+"content_type": "conversation",
+"heading": "Sample Chatbot Conversations",
+"paragraph": "The conversation dataset contains example customer and chatbot interactions used for conversational AI training. Example interactions include customers asking to track orders and bots requesting order IDs, or customers asking about missing refunds and bots explaining refund timelines. These examples help improve response generation and conversational flow in customer support automation.",
+"semantic_tags": [
+"conversation_dataset",
+"dialogue_training",
+"chatbot_examples"
+],
+"important_entities": [
+"Track my order",
+"Refund not received",
+"order ID",
+"refund timeline"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Conversation Dataset",
+"subtopic": "Training Conversations"
+}
+}
+]
+},
+{
+"section_id": "SEC_021",
+"section_title": "Notification Data",
+"section_summary": "Contains customer notification templates and event-based alerts.",
+"keywords": [
+"notifications",
+"alerts",
+"refund updates",
+"delivery updates"
+],
+"content": [
+{
+"content_id": "NOTIF_001",
+"content_type": "dataset",
+"heading": "Notification Templates",
+"paragraph": "The notification dataset contains customer-facing notification templates triggered during different operational events. Notifications include order placed confirmations, order shipped alerts, delivery arrival updates, refund initiated notifications, refund completed confirmations, and promotional offer alerts. These templates support real-time customer engagement and status communication.",
+"semantic_tags": [
+"notifications",
+"event_alerts",
+"customer_updates"
+],
+"important_entities": [
+"Order placed",
+"Refund initiated",
+"Offer alerts",
+"Delivery arriving"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Notifications",
+"subtopic": "Templates"
+}
+}
+]
+},
+{
+"section_id": "SEC_022",
+"section_title": "Error Handling Data",
+"section_summary": "Contains common error responses and operational failure scenarios.",
+"keywords": [
+"error handling",
+"server busy",
+"payment failed",
+"OTP expired"
+],
+"content": [
+{
+"content_id": "ERR_001",
+"content_type": "error_handling",
+"heading": "Common Operational Errors",
+"paragraph": "The error handling dataset contains standardized error responses and operational failure scenarios encountered within the quick commerce platform. Common errors include payment failures, expired OTPs, product unavailability, delayed deliveries, busy servers, and invalid coupons. These error definitions help chatbot systems provide consistent troubleshooting assistance and guide customers toward resolution steps.",
+"semantic_tags": [
+"error_handling",
+"system_failures",
+"troubleshooting"
+],
+"important_entities": [
+"Payment failed",
+"OTP expired",
+"Server busy",
+"Coupon invalid"
+],
+"references": [],
+"metadata": {
+"page_number": "",
+"topic": "Error Handling",
+"subtopic": "Failure Scenarios"
+}
+}
+]
+}
+]
+}
