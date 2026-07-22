@@ -1,107 +1,125 @@
 import streamlit as st
 from rag_chatbot import rag_chat
 
-# Page Configuration
+# =====================================================
+# PAGE CONFIGURATION
+# =====================================================
+
 st.set_page_config(
     page_title="Zepto AI Assistant",
-    page_icon="🤖",
+    page_icon="⚡",
     layout="wide"
 )
 
-# CSS Styling
+# =====================================================
+# CUSTOM CSS
+# =====================================================
+
 st.markdown("""
 <style>
 
-section[data-testid="stSidebar"] {
-    width: 320px !important;
+.main {
+    padding-top: 0.5rem;
 }
 
-/* Sticky Header */
+/* HEADER CARD */
+
 .header-box {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-
     background: linear-gradient(90deg,#7c3aed,#4f46e5);
-    padding: 12px 20px;
-    border-radius: 12px;
     color: white;
-    margin-bottom: 15px;
+    padding: 18px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
 }
 
 
 
-/* User Message */
-.user-bubble {
-    background: #25D366;
-    color: white;
-    padding: 12px;
-    border-radius: 15px 15px 0px 15px;
-    max-width: 70%;
-    margin-left: auto;
-    margin-top: 10px;
-    margin-bottom: 10px;
-    word-wrap: break-word;
+/* SIDEBAR TITLE */
+
+.quick-title {
+    text-align: center;
+    color: #4f46e5;
+    font-weight: bold;
 }
 
-/* Bot Message */
-.bot-bubble {
-    background: #2D3748;
-    color: white;
-    padding: 12px;
-    border-radius: 15px 15px 15px 0px;
-    max-width: 85%;
-    margin-top: 10px;
-    margin-bottom: 10px;
-    word-wrap: break-word;
+/* CHAT BUBBLE EFFECT */
+
+.chat-bubble {
+    transition: all 0.2s ease;
+}
+
+.chat-bubble:hover {
+    transform: scale(1.01);
 }
 
 </style>
 """, unsafe_allow_html=True)
 
-# Header
+# =====================================================
+# HEADER CARD
+# =====================================================
+
 st.markdown("""
 <div class="header-box">
-    <h2 style="margin-bottom:5px;">🤖 Zepto AI Assistant</h2>
-    <div>Quick Commerce Support</div>
-    <div>🟢 Online</div>
+    <h1 style="
+    margin-bottom:5px;
+    font-size:42px;
+    font-weight:700;
+">
+    ⚡ Zepto AI Assistant
+</h1>
+
+<p style="
+    margin-top:0;
+    font-size:18px;
+    opacity:0.95;
+">
+    Quick Commerce Customer Support Assistant
+</p>
 </div>
 """, unsafe_allow_html=True)
 
-# Session State
+# =====================================================
+# SESSION STATE
+# =====================================================
+
 if "messages" not in st.session_state:
     st.session_state.messages = []
 
-# Sidebar
+# =====================================================
+# SIDEBAR
+# =====================================================
+
 with st.sidebar:
 
-    st.header("⚡ Quick Actions")
+    st.markdown(
+        "<p class='quick-title'>⚡ Quick Actions</p>",
+        unsafe_allow_html=True
+    )
 
-    faq_questions = [
-        "📍 How can I track my order?",
-        "⏱️ What is the delivery time?",
-        "❌ How do I cancel my order?",
-        "💳 What payment methods are accepted?",
-        "💰 What is the refund policy?",
-        "🔄 What is the return policy?",
-        "🎁 How do I apply a coupon?",
-        "📞 How do I contact customer support?",
-        "🔒 What is the privacy policy?"
+    quick_questions = [
+        "How can I track my order?",
+        "What is the refund policy?",
+        "How do I cancel my order?",
+        "What payment methods are accepted?",
+        "How do I return a product?",
+        "How can I contact customer support?",
+        
     ]
 
-    for question in faq_questions:
+    for question in quick_questions:
 
         if st.button(question, use_container_width=True):
 
-            clean_question = question[2:].strip()
-
             st.session_state.messages.append({
                 "role": "user",
-                "content": clean_question
+                "content": question
             })
 
-            with st.spinner("Generating response..."):
-                answer = rag_chat(clean_question)
+            with st.spinner("🤖 Zepto AI Assistant is typing..."):
+                answer = rag_chat(question)
 
             st.session_state.messages.append({
                 "role": "assistant",
@@ -116,55 +134,103 @@ with st.sidebar:
         st.session_state.messages = []
         st.rerun()
 
-# Welcome Message
-if len(st.session_state.messages) == 0:
+# =====================================================
+# WELCOME MESSAGE
+# =====================================================
+
+if not st.session_state.messages:
+
     st.info(
-        "👋 Welcome to Zepto AI Assistant! Ask me anything about orders, delivery, payments, products, offers, and customer support."
+        """
+        👋 Welcome to Zepto AI Assistant
+
+        Ask questions related to:
+
+        • Orders & Tracking
+        • Refunds & Returns
+        • Payments & UPI
+        • Delivery Issues
+        • Zepto Pass
+        • Coupons & Offers
+        • Customer Support
+        """
     )
 
-# Chat Title
-st.markdown("## 💬 Chat")
 
+# =====================================================
+# CHAT CONTAINER
+# =====================================================
 
-# Chat Messages
-for message in st.session_state.messages:
+chat_container = st.container(height=700)
 
-    if message["role"] == "user":
+with chat_container:
 
-        st.markdown(
-            f"""
-            <div class="user-bubble">
-                👤 {message["content"]}
-            </div>
-            """,
-            unsafe_allow_html=True
-        )
+    for msg in st.session_state.messages:
 
-    else:
+        content_html = msg["content"].replace("\n", "<br>")
 
-        st.markdown(
-            f"""
-            <div class="bot-bubble">
-                🤖 {message["content"]}
-            </div>
-            """,
-            unsafe_allow_html=True
-        )
+        if msg["role"] == "user":
 
+            col1, col2 = st.columns([1, 4])
 
+            with col2:
+                st.markdown(
+                    f"""
+                    <div class="chat-bubble" style="
+                        background:#25D366;
+                        color:white;
+                        padding:12px;
+                        border-radius:15px 15px 0px 15px;
+                        text-align:left;
+                        margin-bottom:10px;
+                        width:fit-content;
+                        margin-left:auto;
+                        max-width:80%;
+                        word-wrap:break-word;">
+                        👤 {content_html}
+                    </div>
+                    """,
+                    unsafe_allow_html=True
+                )
 
-# Chat Input
-if prompt := st.chat_input(
-    "Ask about orders, payments, returns, delivery..."
-):
+        else:
+
+            col1, col2 = st.columns([4, 1])
+
+            with col1:
+                st.markdown(
+                    f"""
+                    <div class="chat-bubble" style="
+                        background:#2D3748;
+                        color:white;
+                        padding:12px;
+                        border-radius:15px 15px 15px 0px;
+                        text-align:left;
+                        margin-bottom:10px;
+                        width:fit-content;
+                        max-width:80%;
+                        word-wrap:break-word;">
+                        🤖 {content_html}
+                    </div>
+                    """,
+                    unsafe_allow_html=True
+                )
+
+# =====================================================
+# CHAT INPUT
+# =====================================================
+
+user_query = st.chat_input("Ask Zepto Assistant...")
+
+if user_query:
 
     st.session_state.messages.append({
         "role": "user",
-        "content": prompt
+        "content": user_query
     })
 
-    with st.spinner("Generating response..."):
-        answer = rag_chat(prompt)
+    with st.spinner("🤖 Zepto AI Assistant is typing..."):
+        answer = rag_chat(user_query)
 
     st.session_state.messages.append({
         "role": "assistant",
@@ -172,3 +238,4 @@ if prompt := st.chat_input(
     })
 
     st.rerun()
+

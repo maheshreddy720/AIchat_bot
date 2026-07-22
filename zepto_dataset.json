@@ -301,8 +301,8 @@
 {
 "content_id": "PROD_002",
 "content_type": "dataset",
-"heading": "Product Categories and Pricing",
-"paragraph": "The system organizes products into categories such as Fruits and Vegetables, Dairy and Breakfast, Snacks and Drinks, Instant Food, Frozen Food, Personal Care, Cleaning Essentials, Baby Care, Pet Care, Electronics, Fashion, and Stationery. Product availability states include in stock, out of stock, and limited stock. Pricing information includes selling price, maximum retail price, discount percentages, and combo offers, enabling personalized recommendations and promotional targeting.",
+"heading": "Product Categories Available on Zepto",
+"paragraph": "Zepto's product catalog is organized into the following categories: Fruits and Vegetables, Dairy and Breakfast, Snacks and Drinks, Instant Food, Frozen Food, Personal Care, Cleaning Essentials, Baby Care, Pet Care, Electronics, Fashion, and Stationery. Each category contains multiple products with details such as selling price, maximum retail price, discount percentages, and combo offers. Product availability is tracked using status values including in stock, out of stock, and limited stock, enabling personalized recommendations and promotional targeting.",
 "semantic_tags": [
 "product_categories",
 "pricing_information",
